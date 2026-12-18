@@ -1,0 +1,12 @@
+{
+  "name": "prepros-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 9009",
+    "deploy": "prepros build --clean --production --wait-settlement && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}

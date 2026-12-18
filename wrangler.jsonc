@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "prepros-cloudflare",
+  "main": "api/index.ts",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./build",
+    "binding": "ASSETS"
+  }
+}
